@@ -15,6 +15,8 @@ import sys
 import re
 import os
 
+import utils.transport
+import utils.session
 def is_readonly(func_name):
     """Returns True if the function is a read-only getter or view query."""
     return (
